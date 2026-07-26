@@ -1,0 +1,20 @@
+{
+  "name": "summon-spike-and-lucy",
+  "interface": {
+    "displayName": "Project Viability Review - Spike & Lucy"
+  },
+  "plugins": [
+    {
+      "name": "spike-lucy-reviewers",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spike-lucy-reviewers"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

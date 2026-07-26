@@ -1,0 +1,8 @@
+interface:
+  # CUSTOMIZE: Agent names. Change both display names here and apply the rename consistently across all skills and plugin metadata.
+  display_name: "Spike & Lucy Debate"
+  short_description: "Seek closure on material objections"
+  # CUSTOMIZE: Invocation phrases. Edit the human-facing wording after the $spike-lucy-debate token; keep the skill token unless migrating the skill ID.
+  default_prompt: "Use $spike-lucy-debate for a bounded debate seeking closure on material objections."
+policy:
+  allow_implicit_invocation: true

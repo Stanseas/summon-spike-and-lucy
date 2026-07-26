@@ -1,0 +1,8 @@
+interface:
+  # CUSTOMIZE: Agent names. Change the display label here and apply the rename consistently across all skills and plugin metadata.
+  display_name: "Spike"
+  short_description: "Simplify the work and improve the approach"
+  # CUSTOMIZE: Invocation phrases. Edit the human-facing wording after the $spike-review token; keep the skill token unless migrating the skill ID.
+  default_prompt: "Use $spike-review to simplify this plan and improve the approach without weakening the outcome."
+policy:
+  allow_implicit_invocation: true
